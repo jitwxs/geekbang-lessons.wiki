@@ -30,10 +30,7 @@ java -jar xxx.jar
 
 **验证 Config 对象在 my-web-mvc 的使用**
 
-> 没明白题目意思。
->
-> 因为 `DefaultConfigProviderResolver` 这个类已经放进 SPI 了，那么我直接使用 `ConfigProviderResolver.instance().getConfig()` 就能取到了。
+> 直接使用 `ConfigProviderResolver.instance().getConfig()` 就能取到了, 没有特意在 my-web-mvc 工程中实现
 >
 > 参考代码：org.geektimes.projects.user.web.DefaultServletContextListener#testMicroprofile
->
-> 为什么要问在 ServletContext 和 ThreadLocal  中如何获取呢，和这个没有关系吧？
+
